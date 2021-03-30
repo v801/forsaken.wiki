@@ -1,1 +1,1 @@
-Welcome to the uniqueWeapons wiki!
+# Welcome to the uniqueWeapons wiki!
