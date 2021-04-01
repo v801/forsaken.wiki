@@ -1,5 +1,5 @@
 # Static Cleaver    
-### Lightning Battleaxe / Eikthyr    
+### Lightning [Battleaxe](https://valheim.fandom.com/wiki/Battleaxe) / [Eikthyr](https://valheim.fandom.com/wiki/Eikthyr)    
 
 **Crafting:**    
 30 FineWood    
