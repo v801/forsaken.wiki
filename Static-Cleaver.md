@@ -1,1 +1,13 @@
-Test
+# Static Cleaver    
+### Lightning Battleaxe / Eikthyr    
+
+**Crafting:**    
+30 FineWood    
+12 LeatherScraps    
+90 Silver     
+1 TrophyEikthyr     
+[Forge Level 1]
+
+**Moveset:**    
+Primary: 1h sword swing    
+Secondary: 2h atgeir 360 degree cleave    
