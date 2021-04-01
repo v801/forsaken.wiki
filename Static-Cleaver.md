@@ -20,6 +20,7 @@ Secondary: 2h atgeir 360 degree cleave
 **Stats:**    
 Weight:    
 Durability:    
-Slash: 75    
-Lightning: 40    
+Slash Dmg: 75    
+Lightning Dmg: 40    
+Total Dmg: 115    
 Movement Speed: -20%    
