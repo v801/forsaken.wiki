@@ -1,4 +1,16 @@
-List of all Weapons and Types.
+List of all Weapons and Types.    
+
+Weapon Types
+[Sword]()    
+[Axe]()    
+[Fist]()    
+[Polearm]()    
+[Sledge]()    
+[Mace]()    
+[Bow]()    
+[Hand]()    
+
+Weapons    
 
 [Static Cleaver]()    
 [Spiritine, the Primordial Impaler]()    
