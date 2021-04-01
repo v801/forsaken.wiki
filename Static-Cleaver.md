@@ -1,4 +1,4 @@
-# Static Cleaver    
+ 
 ### Lightning [Battleaxe](https://valheim.fandom.com/wiki/Battleaxe)
 
 **Boss:**    
