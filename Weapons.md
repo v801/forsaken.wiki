@@ -11,7 +11,7 @@ List of all Weapons and Types.
 [Hand]()    
 
 ### Weapons    
-[Static Cleaver]()    
+[Static Cleaver](https://github.com/v801/uniqueWeapons/wiki/Static-Cleaver)    
 [Spiritine, the Primordial Impaler]()    
 [Rotclub]()    
 [Wyrmfist]()    
