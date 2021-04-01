@@ -16,3 +16,10 @@ Forge, Level 1
 **Moveset:**    
 Primary: 1h sword swing    
 Secondary: 2h atgeir 360 degree cleave    
+
+**Stats:**    
+Weight:    
+Durability:    
+Slash: 75
+Lightning: 40
+Movement Speed: -20%    
