@@ -1,3 +1,10 @@
-Welcome to the uniqueWeapons wiki!
+List of all Weapons and Types.
 
-More info soon.
+[Static Cleaver]
+[Spiritine, the Primordial Impaler]
+[Rotclub]
+[Wyrmfist]
+[Wyrmripper]
+[Aegis of the Dead King]
+[Riftblade]
+[Chaotic Hand]
