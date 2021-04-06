@@ -3,4 +3,3 @@ Unique Weapons is a mod for Valheim.  It aims to add a large variety of unique (
 Important Links
 -
 [Weapons List](https://github.com/v801/uniqueWeapons/wiki/Weapons)    
-[Damage Tables](https://github.com/v801/uniqueWeapons/wiki/Damage-Tables)    
